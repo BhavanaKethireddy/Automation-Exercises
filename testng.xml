@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="TestSuite">
+  <test name="Login Test">
+    <classes>
+      <class name="com.AutomationExcrcisesTestCases.TC01_Register_User"/>
+      <class name="com.AutomationExcrcisesTestCases.TC02_Login_With_Correct_Email_Password"/>
+      <class name="com.AutomationExcrcisesTestCases.TC03_Login_With_Incorrect_Email_Password"/>
+      <class name="com.AutomationExcrcisesTestCases.TC04_Logout_User"/>
+      <class name="com.AutomationExcrcisesTestCases.TC05_Register_User_With_Existing_Mail"/>
+      <class name="com.AutomationExcrcisesTestCases.TC06_Contact_Us_Form"/>
+      <class name="com.AutomationExcrcisesTestCases.TC07_Verify_Req_Test_Scenario"/>
+      <class name="com.AutomationExcrcisesTestCases.TC08_Verify_AllProducts_ProductDetail_Page"/>
+      <class name="com.AutomationExcrcisesTestCases.TC09_Search_Product"/>
+      <class name="com.AutomationExcrcisesTestCases.TC10_Verify_Subscription_HomePage"/>
+    </classes>
+  </test>
+</suite>

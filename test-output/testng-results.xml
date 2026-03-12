@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-11T15:46:37 IST" name="TestSuite" finished-at="2026-03-11T15:48:12 IST" duration-ms="95243">
+    <groups>
+    </groups>
+    <test started-at="2026-03-11T15:46:37 IST" name="Login Test" finished-at="2026-03-11T15:48:12 IST" duration-ms="95243">
+      <class name="com.AutomationExcrcisesTestCases.TC07_Verify_Req_Test_Scenario">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.AutomationExcrcisesTestCases.TC07_Verify_Req_Test_Scenario@57a78e3]" started-at="2026-03-11T15:47:09 IST" name="setUp" finished-at="2026-03-11T15:47:17 IST" duration-ms="7799" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="test()[pri:0, instance:com.AutomationExcrcisesTestCases.TC07_Verify_Req_Test_Scenario@57a78e3]" started-at="2026-03-11T15:47:17 IST" name="test" finished-at="2026-03-11T15:47:22 IST" duration-ms="4571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- com.AutomationExcrcisesTestCases.TC07_Verify_Req_Test_Scenario -->
+      <class name="com.AutomationExcrcisesTestCases.TC08_Verify_AllProducts_ProductDetail_Page">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.AutomationExcrcisesTestCases.TC08_Verify_AllProducts_ProductDetail_Page@402c4085]" started-at="2026-03-11T15:47:22 IST" name="setUp" finished-at="2026-03-11T15:47:33 IST" duration-ms="11654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="test()[pri:0, instance:com.AutomationExcrcisesTestCases.TC08_Verify_AllProducts_ProductDetail_Page@402c4085]" started-at="2026-03-11T15:47:33 IST" name="test" finished-at="2026-03-11T15:47:49 IST" duration-ms="16005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- com.AutomationExcrcisesTestCases.TC08_Verify_AllProducts_ProductDetail_Page -->
+      <class name="com.AutomationExcrcisesTestCases.TC06_Contact_Us_Form">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.AutomationExcrcisesTestCases.TC06_Contact_Us_Form@4681c175]" started-at="2026-03-11T15:46:50 IST" name="setUp" finished-at="2026-03-11T15:46:59 IST" duration-ms="9464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Test()[pri:0, instance:com.AutomationExcrcisesTestCases.TC06_Contact_Us_Form@4681c175]" started-at="2026-03-11T15:46:59 IST" name="Test" finished-at="2026-03-11T15:47:09 IST" duration-ms="10352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test -->
+      </class> <!-- com.AutomationExcrcisesTestCases.TC06_Contact_Us_Form -->
+      <class name="com.AutomationExcrcisesTestCases.TC05_Register_User_With_Existing_Mail">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.AutomationExcrcisesTestCases.TC05_Register_User_With_Existing_Mail@173ed316]" started-at="2026-03-11T15:46:37 IST" name="setUp" finished-at="2026-03-11T15:46:45 IST" duration-ms="8277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="test()[pri:0, instance:com.AutomationExcrcisesTestCases.TC05_Register_User_With_Existing_Mail@173ed316]" started-at="2026-03-11T15:46:45 IST" name="test" finished-at="2026-03-11T15:46:50 IST" duration-ms="4204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- com.AutomationExcrcisesTestCases.TC05_Register_User_With_Existing_Mail -->
+      <class name="com.AutomationExcrcisesTestCases.TC10_Verify_Subscription_HomePage">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.AutomationExcrcisesTestCases.TC10_Verify_Subscription_HomePage@2767e23c]" started-at="2026-03-11T15:48:03 IST" name="setUp" finished-at="2026-03-11T15:48:12 IST" duration-ms="9431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="test()[pri:0, instance:com.AutomationExcrcisesTestCases.TC10_Verify_Subscription_HomePage@2767e23c]" started-at="2026-03-11T15:48:12 IST" name="test" finished-at="2026-03-11T15:48:12 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- com.AutomationExcrcisesTestCases.TC10_Verify_Subscription_HomePage -->
+      <class name="com.AutomationExcrcisesTestCases.TC09_Search_Product">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.AutomationExcrcisesTestCases.TC09_Search_Product@6fa51cd4]" started-at="2026-03-11T15:47:49 IST" name="setUp" finished-at="2026-03-11T15:47:57 IST" duration-ms="7805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="test()[pri:0, instance:com.AutomationExcrcisesTestCases.TC09_Search_Product@6fa51cd4]" started-at="2026-03-11T15:47:57 IST" name="test" finished-at="2026-03-11T15:48:02 IST" duration-ms="5307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- com.AutomationExcrcisesTestCases.TC09_Search_Product -->
+    </test> <!-- Login Test -->
+  </suite> <!-- TestSuite -->
+</testng-results>
